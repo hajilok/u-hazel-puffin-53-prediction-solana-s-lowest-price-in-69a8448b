@@ -4,10 +4,10 @@
 from pathlib import Path
 import sys
 
-# Round-2 pairwise-optimized Gen-3 champion (120 UTF-8 bytes, pure ASCII, single line)
+# Round-3 pairwise-optimized Gen-3 champion (135 UTF-8 bytes, pure ASCII, single line)
 PREDICTION_LINE = (
-    "$51.32 USD is SOL's low in the next 24 hours: "
-    "zero spot ETF inflows leave Dec 4's $52 floor bare. Bid the FOMC stop-run."
+    "$49.80 USD is SOL's low in the next 24 hours: "
+    "FOMC, CPI, and $12M in spot ETF outflows flush longs 17% below $60. Bid the sub-50 sweep."
 )
 
 
